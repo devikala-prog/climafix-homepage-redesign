@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CLIMAFIX Summit 2025 — Redesign Template</title>
+  <meta name="description" content="CLIMAFIX Summit 2025 — Accelerating industrial decarbonization through startups, corporates & research." />
+  <style>
+    :root{
+      --accent:#0ea5a1; /* teal-ish */
+      --accent-dark:#0b7f7b;
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:#0f172a}
+    a{color:inherit;text-decoration:none}
+
+    /* Header */
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));backdrop-filter:blur(6px);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(15,23,42,0.04)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{height:44px;width:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:grid;place-items:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;align-items:center}
+    .cta{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;font-weight:600;transition:background 0.3s ease}
+    .cta:hover{background:var(--accent-dark)}
+
+    /* Hero with background */
+    .hero{position:relative;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:96px 6vw;overflow:hidden;color:white}
+    .hero::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1503264116251-35a269479413?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;z-index:-2}
+    .hero::after{content:"";position:absolute;inset:0;background:rgba(15,23,42,0.55);z-index:-1}
+    .hero-left h1{font-size:clamp(28px,4vw,44px);margin:0 0 12px;line-height:1.05}
+    .hero-left p{color:#e2e8f0;margin:0 0 18px}
+    .hero-ctas{display:flex;gap:12px}
+    .secondary{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.6);background:transparent;color:white}
+    .hero-right{background:rgba(255,255,255,0.1);backdrop-filter:blur(6px);padding:18px;border-radius:12px;color:white}
+    .hero-card{background:rgba(255,255,255,0.15);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.3)}
+
+    /* Countdown */
+    .countdown{display:flex;gap:14px;margin-top:20px}
+    .count-box{flex:1;text-align:center;background:rgba(255,255,255,0.1);padding:10px;border-radius:8px}
+    .count-box strong{display:block;font-size:20px}
+
+    /* Sections */
+    .section{padding:44px 6vw}
+    .grid{display:grid;gap:18px}
+    .three-col{grid-template-columns:repeat(3,1fr)}
+    .four-col{grid-template-columns:repeat(4,1fr)}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(15,23,42,0.04);transition:transform 0.3s ease}
+    .card:hover{transform:translateY(-4px)}
+    .track-icon{height:52px;width:52px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),#7dd3fc);color:white;font-weight:700}
+
+    /* Speakers carousel */
+    .speakers-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-behavior:smooth}
+    .speaker{min-width:200px;background:linear-gradient(180deg,white,#fbfdff);border-radius:12px;padding:12px;display:flex;gap:12px;align-items:center;transition:transform 0.3s ease}
+    .speaker:hover{transform:scale(1.05)}
+    .speaker img{height:56px;width:56px;border-radius:999px;object-fit:cover}
+
+    /* Footer */
+    footer{padding:28px 6vw;background:#0f172a;color:white}
+    footer .muted{color:#cbd5e1}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr; padding:64px 5vw}
+      nav ul{display:none}
+      .speakers-row{padding:0}
+    }
+    @media (max-width:640px){
+      .three-col{grid-template-columns:1fr}
+      .four-col{grid-template-columns:repeat(2,1fr)}
+      .topbar{padding:12px}
+      .hero-left h1{font-size:24px}
+      .hero-right{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">CF</div>
+      <div>
+        <div style="font-weight:700">CLIMAFIX</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">Summit 2025 — Accelerating Decarbonization</div>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#tracks">Tracks</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#partners">Partners</a></li>
+      </ul>
+    </nav>
+
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="secondary" href="#register">View Agenda</a>
+      <a class="cta" href="#register">Register Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-label="Main hero">
+      <div class="hero-left">
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px">
+          <span style="background:var(--accent);color:white;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px">Summit • Oct 2025</span>
+          <span style="color:#e2e8f0;font-size:13px">Hybrid • Chennai</span>
+        </div>
+        <h1>CLIMAFIX Summit 2025 — Innovate. Connect. Decarbonize.</h1>
+        <p>India's premier climate-tech summit bringing startups, investors, corporates and researchers together to accelerate industrial decarbonization.</p>
+
+        <div class="hero-ctas">
+          <a class="cta" href="#register">Register Now</a>
+          <a class="secondary" href="#tracks">Explore Tracks</a>
+        </div>
+
+        <div class="countdown" id="countdown"></div>
+      </div>
+
+      <aside class="hero-right" aria-hidden="true">
+        <div class="hero-card">
+          <h3 style="margin:0 0 8px">Summit Snapshot</h3>
+          <p style="margin:0 0 12px">Four focused tracks, curated startup pitches, investor office hours & a translational research forum.</p>
+          <div style="display:flex;gap:10px;flex-direction:column;font-size:14px">
+            <div><strong>📍 Chennai — Hybrid</strong></div>
+            <div><strong>🧭 Tracks:</strong> Bio-Economy, Energy Efficiency, DeepTech, Translational Research</div>
+            <div><strong>🎤 Keynotes & panels</strong></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Other sections unchanged -->
+    <section id="about" class="section">
+      <h2>Why attend CLIMAFIX Summit 2025?</h2>
+      <p class="muted">Fast-track partnerships, meet investors focused on climate-tech, discover deep-tech solutions and collaborate with research institutions to bring viable decarbonization projects to market.</p>
+    </section>
+
+    <!-- Speakers -->
+    <section id="speakers" class="section">
+      <h2>Featured Speakers</h2>
+      <div class="speakers-row">
+        <div class="speaker card"><img src="https://via.placeholder.com/120" alt="Speaker"><div><strong>Dr. Ananya Rao</strong><div class="muted">IIT Madras</div></div></div>
+        <div class="speaker card"><img src="https://via.placeholder.com/120" alt="Speaker"><div><strong>Mr. R. Srinivasan</strong><div class="muted">BigCorp</div></div></div>
+        <div class="speaker card"><img src="https://via.placeholder.com/120" alt="Speaker"><div><strong>Ms. Leela Nair</strong><div class="muted">GreenWorks</div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>
+        <div style="font-weight:700">CLIMAFIX Summit</div>
+        <div class="muted">Contact: summit@climafix.in • +91 98765 43210</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <a class="secondary" href="#">Privacy</a>
+        <a class="secondary" href="#">Terms</a>
+        <a class="cta" href="#register">Register</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Countdown timer
+    const summitDate = new Date("October 10, 2025 09:00:00").getTime();
+    const countdownEl = document.getElementById('countdown');
+    setInterval(()=>{
+      const now = new Date().getTime();
+      const diff = summitDate - now;
+      if(diff <= 0){ countdownEl.innerHTML = "<strong>We are live!</strong>"; return; }
+      const d = Math.floor(diff/(1000*60*60*24));
+      const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+      const m = Math.floor((diff%(1000*60*60))/(1000*60));
+      const s = Math.floor((diff%(1000*60))/1000);
+      countdownEl.innerHTML = `
+        <div class="count-box"><strong>${d}</strong>Days</div>
+        <div class="count-box"><strong>${h}</strong>Hours</div>
+        <div class="count-box"><strong>${m}</strong>Min</div>
+        <div class="count-box"><strong>${s}</strong>Sec</div>`;
+    },1000);
+  </script>
+</body>
+</html>
